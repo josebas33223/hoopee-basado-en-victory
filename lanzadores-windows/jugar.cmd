@@ -92,6 +92,10 @@ if not defined VICTORY_LOG set "VICTORY_LOG=warn"
 rem Rendimiento (2026-12-02):
 rem - no bajar a un solo hilo cuando la memoria esta justa
 set "VICTORY_PRESSURE_CAP=0"
+rem - pasadas que se saltean (de VIctory LITE / Dathinel/victory-4gb): decal defrag, heat-haze,
+rem   41 bvh_skinning y 4 de sondas de luz de ray tracing. ~40 ms por cuadro menos en placas chicas.
+rem   VICTORY_SKIP_PIPELINES= (vacio) las vuelve a correr.
+if not defined VICTORY_SKIP_PIPELINES set "VICTORY_SKIP_PIPELINES=023439f44041b689,02384a60fda6f2d0,14264103296aa43a,1a77e876755eff12,207bf7d2f14a87e6,240cb516c1af0bc3,2cb480030989538a,3592426e3e9142d8,3cf39f4495b908d0,409e2cddc90b6d0d,4518151afe8c6c09,4a1a6cda9de2974b,60b09004fef7f2f1,64fe9fa3cb71d57f,6b39336022e5e663,71ab19b0a4669299,731a39171b568298,75bd00da58a1615c,77edaab306206e9a,81dc252c4d183e30,822e62ded676ef45,827b309e779552d7,82a2ad6d07417d36,878933b499cfa14d,8f9eb68d0c6dd5cf,904e7a51e3fab26c,90a0692af4320129,952fd529dd779b27,96d1ef386a0ddcfb,9db486cee396e315,9ffcaff533995118,a567b9ef845fb680,aff8936db59182b7,b5a672a450b321e2,b8e420aac4197681,c7213dc64c67638b,c7aef9c89f12051f,c968414adaaeb93d,ca2c77616107b128,cb90a66c7fe122aa,cd34b8dd52ee5c0c,ce33eeaaf36bce05,ced45910ad577dcb,cfd83392ec9ae408,d28b4922384831fe,d3022ba8427bc72c,dd24ff46af3ae6ee,e06a21f3cea46973,f16876929fa64f9f"
 rem - detalle del juego (parches de VIctory-xmem): distancia de modelos detallados y objetos chicos
 if not defined VICTORY_LOD_SCALE set "VICTORY_LOD_SCALE=0.5"
 if not defined VICTORY_SMALL_CULL set "VICTORY_SMALL_CULL=2.0"
